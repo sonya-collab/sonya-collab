@@ -1,12 +1,15 @@
+
 # Software Projects
 
 Selected projects in scientific software development, experimental automation, image processing, data analysis, and computational physics.
 
-A large part of this work focuses on software for photoluminescence microscopy and the characterization of individual quantum emitters, alongside projects in deep learning and quantum computing.
+A large part of this work focuses on software developed for a photoluminescence microscopy setup and the automated characterization of individual quantum emitters. The projects include the core measurement framework as well as supporting applications for optical alignment, emitter localization, drift analysis, tracking, and measurement data processing.
+
+Other projects include applications of deep learning and quantum computing.
 
 **Repositories:** [GitLab Profile](https://gitlab.lrz.de/sonyak) · [GitHub Profile](https://github.com/sonya-collab)
 
-### Technologies
+### Technologies & Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -23,61 +26,69 @@ A large part of this work focuses on software for photoluminescence microscopy a
 
 Software developed around a photoluminescence microscopy setup for automated characterization and analysis of individual quantum emitters.
 
+
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left" style="padding: 24px;">
 
-### Qudi-PL
-<sub>MAJOR CONTRIBUTOR · COLLABORATIVE PROJECT</sub>
+<h3 align="left" style="margin: 0 0 12px 0;">Qudi-PL</h3>
+<p align="left" style="margin: 0 0 12px 0;"><sub>MAJOR CONTRIBUTOR · COLLABORATIVE PROJECT</sub></p>
 
-Extension of the modular Qudi framework for automated characterization of individual quantum emitters.
+<p style="margin: 0 0 12px 0;">Extension of the modular Qudi framework for automated characterization of individual quantum emitters.</p>
 
-Implemented lifetime, second-order correlation (g²), polarization, and saturation measurement modules, adapted spectrometer integration, and developed hardware interfaces and measurement GUIs. Contributed emitter localization, automated acquisition workflows, optical alignment routines, and structured data management.
-
-</td>
-<td width="50%" valign="top">
-
-### Beam Alignment Automation
-<sub>INDEPENDENT PROJECT</sub>
-
-Camera-based system for automatic laser beam centering and alignment using Thorlabs equipment.
-Implemented beam localization, device calibration, and iterative alignment optimization.
+<p style="margin: 0;">Implemented multi-device measurement modules (lifetime, second-order correlation, polarization, saturation, spectometry), and developed hardware interfaces and measurement GUIs. Contributed emitter localization, automated acquisition workflows, optical alignment routines, and structured data management.</p>
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left" style="padding: 24px;">
 
-### Microscope Drift Analysis
-<sub>INDEPENDENT PROJECT</sub>
+<h3 align="left" style="margin: 0 0 12px 0;">Beam Alignment Automation</h3>
+<p align="left" style="margin: 0 0 12px 0;"><sub>SUPPORTING APPLICATION</sub></p>
 
-Desktop application for quantifying system drift in a photoluminescence microscope and investigating its relationship with environmental conditions.
+<p style="margin: 0 0 12px 0;">Camera-based system for automatic laser beam centering and alignment using Thorlabs equipment.</p>
 
-</td>
-<td width="50%" valign="top">
-
-### Emitter Detection and Editor
-<sub>INDEPENDENT PROJECT</sub>
-
-Desktop application for automatic detection and interactive selection of points-of-interest (POIs) in fluorescence scan images of quantum emitters.
+<p style="margin: 0;">Implemented beam localization, device calibration, and iterative alignment optimization.</p>
 
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left" style="padding: 24px;">
 
-### POI Tracking and State Detection
-<sub>RESEARCH PROTOTYPE</sub>
+<h3 align="left" style="margin: 0 0 12px 0;">Microscope Drift Analysis</h3>
+<p align="left" style="margin: 0 0 12px 0;"><sub>SUPPORTING APPLICATION</sub></p>
 
-Research notebook exploring reliable metrics for tracking individual emitters over long time periods and distinguishing emitter behaviour from errors and focus loss.
+<p style="margin: 0;">Desktop application for quantifying system drift in a photoluminescence microscope and investigating its relationship with environmental conditions.</p>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left" style="padding: 24px;">
 
-### Automated Measurement Processing
-<sub>INDEPENDENT PROJECT</sub>
+<h3 align="left" style="margin: 0 0 12px 0;">Emitter Detection and Editor</h3>
+<p align="left" style="margin: 0 0 12px 0;"><sub>SUPPORTING APPLICATION</sub></p>
 
-Workflow for processing Qudi photoluminescence datasets. Extracts usable scientific data from raw result files with minimal user input.
+<p style="margin: 0;">Desktop application for automatic detection and interactive selection of points-of-interest (POIs) in fluorescence scan images of quantum emitters.</p>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top" align="left" style="padding: 24px;">
+
+<h3 align="left" style="margin: 0 0 12px 0;">POI Tracking and State Detection</h3>
+<p align="left" style="margin: 0 0 12px 0;"><sub>RESEARCH PROTOTYPE</sub></p>
+
+<p style="margin: 0;">Research notebook exploring reliable metrics for tracking individual emitters over long time periods and distinguishing emitter behaviour from errors and focus loss.</p>
+
+</td>
+<td width="50%" valign="top" align="left" style="padding: 24px;">
+
+<h3 align="left" style="margin: 0 0 12px 0;">Automated Measurement Processing</h3>
+<p align="left" style="margin: 0 0 12px 0;"><sub>DATA PROCESSING TOOL</sub></p>
+
+<p style="margin: 0;">Workflow for processing Qudi photoluminescence datasets. Extracts usable scientific data from raw result files with minimal user input.</p>
 
 </td>
 </tr>
@@ -89,28 +100,29 @@ Workflow for processing Qudi photoluminescence datasets. Extracts usable scienti
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left" style="padding: 24px;">
 
-### Strong Gravitational Lens Identification with Deep Learning
-<sub>COLLABORATIVE UNIVERSITY PROJECT</sub>
+<h3 align="left" style="margin: 0 0 12px 0;">Strong Gravitational Lens Identification with Deep Learning</h3>
+<p align="left" style="margin: 0 0 12px 0;"><sub>COLLABORATIVE UNIVERSITY PROJECT</sub></p>
 
-Exploration of deep-learning approaches for identifying strong gravitational lenses in multiband astronomical imaging data.
+<p style="margin: 0;">Exploration of deep-learning approaches for identifying strong gravitational lenses in multiband astronomical imaging data.</p>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left" style="padding: 24px;">
 
-### PushQuantum 2025 — Quantum Reservoir Computation
-<sub>COLLABORATIVE HACKATHON PROJECT</sub>
+<h3 align="left" style="margin: 0 0 12px 0;">PushQuantum 2025 — Quantum Reservoir Computation</h3>
+<p align="left" style="margin: 0 0 12px 0;"><sub>COLLABORATIVE HACKATHON PROJECT</sub></p>
 
-Exploration of a quantum reservoir computation model for the Quandela challenge during the PushQuantum 2025 Hackathon.
+<p style="margin: 0 0 12px 0;">Exploration of a quantum reservoir computation model for the Quandela challenge during the PushQuantum 2025 Hackathon.</p>
 
-The public repository also includes an *Additional Experiments* section with alternative approaches explored during the project, including feedforward and Qiskit-based implementations.
+<p style="margin: 0 0 12px 0;">The public repository also includes an <em>Additional Experiments</em> section with alternative approaches explored during the project, including feedforward and Qiskit-based implementations.</p>
 
-[View GitHub repository](https://github.com/Hirmay/quantum_reservoir_PQ)
+<p style="margin: 0;"><a href="https://github.com/Hirmay/quantum_reservoir_PQ">View GitHub repository</a></p>
 
 </td>
 </tr>
 </table>
+
 
 ---
 
